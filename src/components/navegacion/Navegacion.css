@@ -1,0 +1,15 @@
+
+nav {
+    width: 80%;
+}
+
+nav ul  {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+li * {
+    text-decoration: none;
+}

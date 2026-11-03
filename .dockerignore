@@ -1,0 +1,17 @@
+# dependencias
+node_modules/
+
+# build
+dist/
+
+# docker files
+# Dockerfile , docker-compose.yml ,etc.
+
+docker/*
+
+# git
+.git
+.gitignore
+
+# environment variables
+.env
