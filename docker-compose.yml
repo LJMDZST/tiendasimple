@@ -1,19 +1,15 @@
-# docker-compose.yml
-version: "3.9"
-
 services:
   app:
-    build:
-      context: .
-      dockerfile: Dockerfile
-    container_name: shop-vite-app
+    image: node:lts-alpine3.24
+    container_name: tiendasimple-frontend
     ports:
       - "5173:5173"
     volumes:
-      - .:/app
-      - /app/node_modules
+      - ./tiendasimple:/app
+      - ./tiendasimple/node_modules:/app/node_modules
     environment:
       - CHOKIDAR_USEPOLLING=true
-      - VITE_API_URL=http://localhost:3000
+    command: sh -c "cd /app && npm run dev -- --host 0.0.0.0"
+    restart: unless-stopped
     stdin_open: true
     tty: true

@@ -1,0 +1,29 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(140, 169, 22);
+    padding: 0.2rem;
+    border-radius: 1rem;
+}
+
+
+ul {
+    display: flex;
+    margin-right: 3rem;
+    align-items: center;
+    list-style: none;
+    gap:4rem;
+}
+li a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.titulo {
+   font-size: 2rem;
+   color: white;
+   margin-right: 10rem;
+   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
