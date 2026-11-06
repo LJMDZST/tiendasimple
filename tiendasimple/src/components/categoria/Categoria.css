@@ -1,3 +1,6 @@
+.categoria-container {
+    display: flex;
+}
 small.categoria {
     background-color: rgb(244, 202, 161);
     color: rgb(0,0,0,0.4);

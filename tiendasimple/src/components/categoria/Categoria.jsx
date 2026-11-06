@@ -1,7 +1,7 @@
 import './Categoria.css';
 const Categoria = ({categoria = "Categoria"}) => {
     return ( 
-         <small class="categoria"> {categoria}</small>
+         <small className="categoria"> {categoria}</small>
      );
 }
  

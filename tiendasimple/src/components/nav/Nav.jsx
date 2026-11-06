@@ -6,7 +6,7 @@ const Nav = () => {
        
         <ul>
             <li><a className="titulo" href="/">TiendaSimple</a></li>
-            <li><a href="/productos">Catalogo</a></li>
+            <li><a href="/catalogo">Catalogo</a></li>
             <li><a href="/contacto">Contacto</a></li>
         </ul>
     </nav> );

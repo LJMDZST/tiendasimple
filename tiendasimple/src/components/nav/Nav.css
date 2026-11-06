@@ -27,3 +27,13 @@ li a {
    margin-right: 10rem;
    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
+
+@media (max-width: 768px) {
+    .titulo {
+        margin-right: 5rem;
+    }
+    ul {
+    gap:1rem;
+}
+
+}
