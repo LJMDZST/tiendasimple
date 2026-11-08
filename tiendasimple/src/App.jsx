@@ -17,9 +17,7 @@ function App() {
           <header> 
             <Nav /> 
           </header>
-          
           <Router />
-          
           <Footer />
       </div>
     </>

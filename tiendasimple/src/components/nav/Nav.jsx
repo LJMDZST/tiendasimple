@@ -1,13 +1,13 @@
+import { Link } from 'react-router';
 import './Nav.css'
 
 const Nav = () => {
     return ( 
     <nav>
-       
         <ul>
-            <li><a className="titulo" href="/">TiendaSimple</a></li>
-            <li><a href="/catalogo">Catalogo</a></li>
-            <li><a href="/contacto">Contacto</a></li>
+            <li><Link className="titulo" to="/">TiendaSimple</Link></li>
+            <li><Link to="/catalogo">Catalogo</Link></li>
+            <li><Link to="/contacto">Contacto</Link></li>
         </ul>
     </nav> );
 }
