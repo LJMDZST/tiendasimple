@@ -1,7 +1,7 @@
-const express = require('express');
-const cors = require('cors');
+import express, { json } from 'express';
+import cors from 'cors';
 
-const productoControllers = require('./src/controllers/producto');
+import { getProductos } from './src/controllers/producto.js';
 
 const API_PORT = process.env.API_PORT || 3000;
 
@@ -16,8 +16,13 @@ const api = express();
 api.use( cors({origin: WEB_ORIGIN})  );
 
 /** Middleware para parsear el cuerpo de las solicitudes como JSON */
-api.use(express.json());
+api.use(json());
 
+api.all(`${API_PREFIX}`, (req, res, next) => {
+    console.log(`${req.method.toUpperCase()} - ${req.originalUrl}`)
+
+    next();
+});
 
 /** Verificación de estado de la API REST */
 api.get(`${API_PREFIX}/health`, (req, res) => {
@@ -25,7 +30,7 @@ api.get(`${API_PREFIX}/health`, (req, res) => {
 });
 
 /** Endpoint GET /productos -> Listado de Producto */
-api.get(`${API_PREFIX}/productos`, productoControllers.getProductos);
+api.get(`${API_PREFIX}/productos`, getProductos);
 
 /** Iniciar el servidor en el puerto API_PORT */
 api.listen(API_PORT, () => {
