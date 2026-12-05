@@ -1,10 +1,12 @@
 
 export const getProductos = ( setProductos = ()=>{} ) => async () =>  {
 
-    const API_PREFIX = import.meta.env.VITE_API_URL || '/api';
+    const API_URL = import.meta.env.VITE_APP_API_URL || 'HTTP://localhost:3000';
+    const API_PREFIX = import.meta.env.VITE_APP_API_PREFIX || '/api/v1';
 
-
-    fetch(`${API_PREFIX}/productos`)
+    console.log('API_URL:', API_URL);
+    console.log('API_PREFIX:', API_PREFIX);
+    fetch(`${API_URL}${API_PREFIX}/productos`)
         .then( response => response.json() )
         .then( data => {
             setProductos(data.productos);
