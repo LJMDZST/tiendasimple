@@ -1,5 +1,5 @@
 
-const repositorio = require('../repositories/producto');
+const repositorio = require('../repositories/producto.js');
 
 
 /**

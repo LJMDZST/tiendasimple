@@ -17,7 +17,7 @@ services:
     image: node:lts-alpine3.24
     container_name: tiendasimple-backend
     ports:
-      - "{{API_PORT}}:{{API_PORT}}"
+      - "${API_PORT}:${API_PORT}"
     volumes:
       - ./tiendasimple-api:/app
       - ./tiendasimple-api/node_modules:/app/node_modules

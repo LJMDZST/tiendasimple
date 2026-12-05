@@ -1,5 +1,5 @@
 
-const productos = require('../data/productos.json');
+const productos = require('../data/productos.js');
 
 
 /**
