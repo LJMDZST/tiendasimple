@@ -13,14 +13,14 @@ ENV PORT=${API_PORT}
 #directorio de trabajo
 WORKDIR /app
 
-COPY ./tiendasimple-api/package*.json ./
-COPY ./tiendasimple-api/package-lock.json ./
+COPY package*.json ./
+COPY package-lock.json ./
 
 # instalar dependencias
 RUN npm ci
 
 # copiar el resto del código
-COPY ./tiendasimple-api/. .
+COPY . .
 
 # exponer el puerto de la aplicación
 EXPOSE $PORT
