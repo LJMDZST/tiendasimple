@@ -1,5 +1,5 @@
 services:
-  app:
+  frontend:
     image: node:lts-alpine3.24
     container_name: tiendasimple-frontend
     ports:
@@ -13,3 +13,16 @@ services:
     restart: unless-stopped
     stdin_open: true
     tty: true
+  backend:
+    image: node:lts-alpine3.24
+    container_name: tiendasimple-backend
+    ports:
+      - "{{API_PORT}}:{{API_PORT}}"
+    volumes:
+      - ./tiendasimple-api:/app
+      - ./tiendasimple-api/node_modules:/app/node_modules
+    environment:
+      - PORT={{API_PORT}}
+      - WEB_ORIGIN={{WEB_ORIGIN}}
+      - API_PREFIX={{API_PREFIX}}
+    command: sh -c "cd /app && npm run dev -- --host 0.0.0.0"

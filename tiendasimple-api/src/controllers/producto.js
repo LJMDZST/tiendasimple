@@ -1,5 +1,12 @@
 
+const repositorio = require('../repositories/producto');
 
+
+/**
+ * Controlador para manejar las solicitudes relacionadas con los productos.
+ * @module controllers/producto
+ */
 const getProductos = (req, res) => {
-    res.json({ productos: [] });
+    //  TODO llamar a la función del repositorio para obtener los productos
+    res.json({ productos: repositorio.findAllProductos() });
 }
