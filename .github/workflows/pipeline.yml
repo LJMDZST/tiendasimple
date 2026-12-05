@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: 'tiendasimple-api/package-lock.json'
 # Acciones específicas del proyecto
       - name: Instalar dependencias
         run: npm ci
