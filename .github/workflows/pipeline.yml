@@ -13,6 +13,10 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./tiendasimple-api
+
     steps:
 # Acceiones predefinidas
       - name: Descargar el código
@@ -29,10 +33,10 @@ jobs:
         run: npm ci
 
       - name: Verificar sintaxis
-        run: node --check tiendasimple-api/server.js
+        run: node --check server.js
 
       - name: Construir imagen de Docker
-        run: docker build -t tiendasimple-api ./tiendasimple-api
+        run: docker build -t tiendasimple-api .
       
       - name: Disparar despliegues
         env:
