@@ -1,0 +1,6 @@
+.docker-compose.yml
+.dockerignore
+Dockerfile
+/.vscode/
+/node_modules/
+.env
