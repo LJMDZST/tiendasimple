@@ -12,7 +12,7 @@ permissions:
 # Tareas a realizar
 jobs:
   build:
-    runns-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
 # Acceiones predefinidas
       - name: Descargar el código
