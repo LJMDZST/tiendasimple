@@ -11,7 +11,7 @@ const CardProducto = ({
 }) => {
 
     let navigate = useNavigate();
-
+    
 
 
     return ( 
