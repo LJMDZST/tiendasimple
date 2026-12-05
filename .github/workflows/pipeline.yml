@@ -38,5 +38,5 @@ jobs:
           API_PORT: ${{ secrets.API_PORT }}
           WEB_ORIGIN: ${{ secrets.WEB_ORIGIN }}
           API_PREFIX: ${{ secrets.API_PREFIX }}
-          HOST: ${{ secrets.DEPLOY_HOOK_URL }}
+          DEPLOY_HOOK_URL: ${{ secrets.DEPLOY_HOOK_URL }}
         run: curl -X POST $DEPLOY_HOOK_URL 
