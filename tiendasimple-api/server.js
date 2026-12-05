@@ -9,6 +9,10 @@ const API_PREFIX = process.env.API_PREFIX || '/api';
 
 const WEB_ORIGIN = process.env.WEB_ORIGIN || 'http://localhost:8080';
 
+console.log(`API_PORT: ${API_PORT}`);
+console.log(`API_PREFIX: ${API_PREFIX}`);
+console.log(`WEB_ORIGIN: ${WEB_ORIGIN}`);
+
 /** instancia de express */
 const api = express();
 
