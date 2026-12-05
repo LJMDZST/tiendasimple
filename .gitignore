@@ -2,3 +2,4 @@ docker-compose.yml
 /.dockerignore
 /.vscode/
 .env
+vercel_codes.txt

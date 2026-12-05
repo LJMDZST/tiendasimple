@@ -1,8 +1,8 @@
 
 export const getProductos = ( setProductos = ()=>{} ) => async () =>  {
 
-    const API_URL = import.meta.env.VITE_APP_API_URL || 'HTTP://localhost:3000';
-    const API_PREFIX = import.meta.env.VITE_APP_API_PREFIX || '/api/v1';
+    const API_URL = import.meta.env.VITE_API_URL || 'HTTP://localhost:3000';
+    const API_PREFIX = import.meta.env.VITE_API_PREFIX || '/api/v1';
 
     console.log('API_URL:', API_URL);
     console.log('API_PREFIX:', API_PREFIX);
