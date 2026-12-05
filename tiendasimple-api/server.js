@@ -1,4 +1,4 @@
-import express, { json } from 'express';
+import express from 'express';
 import cors from 'cors';
 
 import { getProductos } from './src/controllers/producto.js';
@@ -12,11 +12,13 @@ const WEB_ORIGIN = process.env.WEB_ORIGIN || 'http://localhost:8080';
 /** instancia de express */
 const api = express();
 
+/** Middleware para parsear el cuerpo de las solicitudes como JSON */
+api.use(express.json());
+
+
 /** Middleware para habilitar CORS */
 api.use( cors({origin: WEB_ORIGIN})  );
 
-/** Middleware para parsear el cuerpo de las solicitudes como JSON */
-api.use(json());
 
 api.all(`${API_PREFIX}`, (req, res, next) => {
     console.log(`${req.method.toUpperCase()} - ${req.originalUrl}`)
