@@ -1,54 +1,73 @@
-# Trabajo Práctico N° 1 
+# Universidad Nacional del Litoral
 
-Se construirá un proyecto de sitio web parcial ( solo frontend ).
+## Factultad de Ingeniería y Ciencias Hídricas
 
-## Proyecto : TiendaSimple
+### Tecnicatura en Informática Aplicacda al Diseño Multimedia y de Sitios Web
 
-El objetivo es diseñar una SPA de un catálogo de productos con al menos dos páginas:
+---
+
+## Trabajo Práctico Integrador
+
+### Proyecto : TiendaSimple
+
+Diseñar una SPA de un catálogo de productos con al menos dos páginas:
 * Catálogo : donde se mostraran los productos disponibles.
 * Detalle de producto: donde se muestra para un producto deseado su información.
 
-## Casos de uso
 
-### CU 1 - Ingreso al sitio
+## Trabajo Práctico N° 1 
 
-| Actor |
-|-------|
-|Usuario desconocido|
+Aplicación web SPA implementada en Node.js con herramienta de construcción Vite y librería de renderizado React.
 
-| Curso Normal |
-|--------------|
-|1. El Actor ingresa al sitio web. ( URL : host/tiendasimple/) |
-|2. Se muestra en pantalla:<br>* Cabecera con <br> * Título del sitio <br>  * Barra de Navegación <br> * Contenido ( páginas de la SPA )<br>  * Por defecto el CatálogoDeProductos ( Ver Anexo ) <br> * Pié de página <br> * Desarrollador del sitio |
-|3. El CU Finaliza|
+Páginas :
 
-### CU 2 - Selección de producto 
+* /catalogo , muestra la lista de productos en forma de grilla.
+* /detalle , muestra el detalle del producto con su ID , imágen y descripción completa + precio y categorías
 
-| Actor |
-|-------|
-|Usuario desconocido|
+#### Código de la aplicación
 
-| Pre-condicion |
-|-------|
-|El actor tiene que haber ingresado al sitio y ver el catálogo|
+Ver código en ./tiendasimple
 
-| Curso Normal |
-|--------------|
-|1. El Actor selecciona un Producto del CatálogoDeProductos |
-|2. Se redirige a la página Producto  |
-|3. muestra en pantalla la VistaDeProducto (Ver Anexo)|
-|3. El CU Finaliza |
+## Trabajo Práctico N° 2 
 
-### Anexo
 
-| VistaDeProducto |
-|-----------------|
-| Imagen  |
-| Categoria |
-| Descripción Breve |
-| Descripción Completa |
-| Precio por unidad |
+API REST implementada en Node.js + Framework Express.
 
-| CatalogoDeProductos |
-|-----------------|
-| Grilla de Cards de producto |
+
+Se configura Dockerfile para la api, el pipeline CI de despliegue, y los entornos de publicación tanto para el frontend como el backend.
+
+#### Código de la API
+
+Ver código en ./tiendasimple-api
+
+### Repositorio
+
+Repositorio del proyecto en [https://github.com/LJMDZST/tiendasimple](https://github.com/LJMDZST/tiendasimple)
+
+### Tablero Kanban
+
+Tablero implementado en [https://github.com/users/LJMDZST/projects/1](https://github.com/users/LJMDZST/projects/1)
+
+### Frontend 
+
+Despliegue configurado en [https://vercel.com/](https://vercel.com/)
+
+#### URL de Aplicación
+
+* [https://tiendasimple-dun.vercel.app](https://tiendasimple-dun.vercel.app)
+
+### Backend
+
+Endpoints:
+
+* GET /productos , obtiene el listado de todos productos
+    * _Ver documentación en openapi.yaml_
+
+Despliegue configurado en [https://render.com/](https://render.com/)
+
+
+#### URL de la API
+
+* [https://tiendasimple-api-50jv.onrender.com](https://tiendasimple-api-50jv.onrender.com)
+
+    * Healtcheck : [https://tiendasimple-api-50jv.onrender.com/tiendasimple/api/v1/health](https://tiendasimple-api-50jv.onrender.com/tiendasimple/api/v1/health)
